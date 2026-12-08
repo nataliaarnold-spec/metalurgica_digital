@@ -543,7 +543,13 @@ button {
     color: #a36d10;
 }
 
-.estado-falha .estado {
+/* cores do estado na tela de detalhes */
+.estado.estado-atenção {
+    background: #fff4d5;
+    color: #a36d10;
+}
+
+.estado.estado-falha {
     background: #ffe5e5;
     color: #bd3038;
 }
